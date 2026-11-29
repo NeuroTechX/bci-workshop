@@ -76,6 +76,14 @@ Because BCI evaluation fails silently whenever preprocessing or overlapping time
 
 ---
 
-## Credits & License
+## History
 
-Originally created in May 2015 by **Raymundo Cassani** and **Hubert Banville** (BCI Montréal @ District 3, Concordia University), refreshed in 2017–2018 with **Dano Morrison**, **Sydney Swaine-Simon**, and NeuroTechX contributors, and modernized in 2026 for global chapters and student clubs alongside the wider NeuroTechX open-source ecosystem (see [`HISTORY.md`](HISTORY.md)). Released under the [MIT License](LICENSE.txt).
+- **May 2015** — Raymundo Cassani and Hubert Banville created the original workshop for BCI Montréal at District 3, Concordia University. The exercises used MuLES to stream EEG.
+- **2015–2018** — Early revisions added Muse streaming and IPython notebooks. The 2017–2018 refresh moved to Python 3 and Lab Streaming Layer (LSL), with contributions from Dano Morrison, Sydney Swaine-Simon, and the NeuroTechX community.
+- **2026** — NeuroTechX rebuilt the workshop for chapters, student clubs, and hacknights. Version 2 adds hardware-free EEG simulation and file replay, support for multiple EEG devices, and parallel Python and Timeflux exercises.
+
+See [HISTORY.md](HISTORY.md) for legacy Git tags, contributor credits, and details on how the exercises evolved.
+
+## License
+
+Released under the [MIT License](LICENSE.txt).
